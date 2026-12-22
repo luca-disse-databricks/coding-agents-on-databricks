@@ -69,9 +69,9 @@
   .scene{position:absolute;left:0;top:56px;opacity:0;pointer-events:none;transition:opacity .5s}
   .scene.show{opacity:1;pointer-events:auto}
   .scene .tag{display:none}
-  [data-g]{opacity:0;transition:opacity .55s ease, transform .55s ease;transform:translateY(8px)}
+  [data-g]{opacity:0 !important;transition:opacity .55s ease, transform .55s ease;transform:translateY(8px)}
   svg [data-g]{transform:none}
-  [data-g].on{opacity:1;transform:none}
+  [data-g].on{opacity:1 !important;transform:none}
   .capbar{position:absolute;left:0;right:0;bottom:0;height:52px;background:var(--navy);color:#fff;display:flex;align-items:center;gap:16px;padding:0 40px;z-index:20}
   .capbar .txt{flex:1;font-size:15.5px;transition:opacity .25s}
   .capbar .txt b{color:#FFB4A6}
@@ -321,8 +321,8 @@ claude mcp add playwright -- \
       <path d="M302,386 C332,386 330,400 362,400"/>
       <path d="M302,442 C332,442 330,410 362,410"/>
       <path d="M302,498 C332,498 330,420 362,420"/>
-      <path d="M842,400 C872,400 872,229 902,229"/>
-      <path d="M842,410 C872,410 872,418 902,418"/>
+      <path data-g="5" d="M842,400 C872,400 872,229 902,229"/>
+      <path data-g="5" d="M842,410 C872,410 872,418 902,418"/>
     </g>
     <text data-g="2" x="304" y="264" font-size="10.5" fill="#5F6B70" font-weight="600">model calls</text>
   </svg>
