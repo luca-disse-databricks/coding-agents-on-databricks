@@ -88,7 +88,7 @@
   <section class="slide scene" data-steps="7">
   <!-- Slide 1: architecture. Edit the words between tags; captions are in src/build_site.py (CAPS). -->
   <div class="abs title">One governed platform that any coding agent can read and steer</div>
-  <div class="abs sub">Agents <b style="color:var(--teal)">read context</b> from Unity Ontology and <b style="color:var(--lava)">take actions</b> on the platform directly. The ontology informs; it never runs jobs or changes data.</div>
+  <div class="abs sub">Agents <b style="color:var(--teal)">read context</b> from Unity Ontology and <b style="color:var(--lava)">take actions</b> on the platform directly.</div>
 
   <svg class="ov" viewBox="0 0 1280 720">
     <defs>
@@ -164,7 +164,7 @@
       <span class="chip" style="font-size:11px;padding:4px">SAP BW /<br>S/4HANA</span>
       <span class="chip" style="font-size:11px;padding:4px">POS</span>
       <span class="chip" style="font-size:11px;padding:4px">Adobe<br>Commerce</span>
-      <span class="chip" style="font-size:11px;padding:4px">Zendesk</span>
+      <span class="chip" style="font-size:11px;padding:4px">...</span>
       <span class="chip" style="font-size:11px;padding:4px">Sales-<br>force</span>
       <span class="chip" style="font-size:11px;padding:4px">Meta &amp;<br>Google Ads</span>
       <span class="chip" style="font-size:11px;padding:4px">Files<br>&amp; IoT</span>
@@ -212,7 +212,7 @@
   <div class="abs foot">Every <span style="color:var(--blue);font-weight:600">docs ↗</span> tag is a clickable link to the public documentation (Azure Databricks docs on Microsoft Learn). The four ways agents take action are on the next slide.<span class="pg">1 / 4</span></div>
 </section><section class="slide scene" data-steps="7">
   <!-- Slide 2: ways in. Edit the words between tags; captions are in src/build_site.py (CAPS). -->
-  <div class="abs title">Every door is open: four ways an agent reaches the whole platform</div>
+  <div class="abs title">Four ways an agent reaches the whole platform</div>
   <div class="abs sub">This is how agents take action — Unity Ontology only supplies context. The same four ways in work for Genie Code and for external agents.</div>
 
   <svg class="ov" viewBox="0 0 1280 720">
@@ -271,7 +271,7 @@ databricks bundle deploy -t dev</div>
   <div data-g="4" class="box" style="left:650px;top:192px;width:285px;height:292px;background:#fff;border:1.5px solid var(--line);padding:14px">
     <div style="display:flex;align-items:center"><span class="num">3</span><b style="font-size:16px">MCP servers</b></div>
     <ul class="tight" style="margin:9px 0 10px;min-height:120px">
-      <li><b>Managed:</b> Genie One + Unity Ontology; DBSQL, Sandbox, Web search (Beta)</li>
+      <li><b>Managed:</b> Genie One + Unity Ontology; DBSQL, Sandbox, Web search</li>
       <li><b>From your assets:</b> Genie agents, UC functions, AI Search (Preview, not via Unity Gateway)</li>
       <li><b>Your own:</b> custom MCP servers hosted on Databricks Apps</li>
     </ul>
@@ -311,9 +311,9 @@ claude mcp add playwright -- \
   </div>
 
   <div class="abs foot">Every <span style="color:var(--blue);font-weight:600">↗</span> tag is a clickable link to the public documentation (Azure Databricks docs on Microsoft Learn, unless it names another site).<span class="pg">2 / 4</span></div>
-</section><section class="slide scene" data-steps="7">
+</section><section class="slide scene" data-steps="6">
   <!-- Slide 3: the brain. Edit the words between tags; captions are in src/build_site.py (CAPS). -->
-  <div class="abs title">The brain: any LLM — Databricks-hosted or your own — behind one gateway</div>
+  <div class="abs title" style="font-size:25px;top:47px">Select the right LLM hosted by Databricks or an external provider for your coding agent harness</div>
   <div class="abs sub">Agents started with <code>ug</code> send their model calls through Unity Gateway. Admins decide which models each team may use and what it may spend.</div>
 
   <svg class="ov" viewBox="0 0 1280 720">
@@ -324,15 +324,15 @@ claude mcp add playwright -- \
       <path d="M302,398 C332,398 330,400 362,400"/>
       <path d="M302,454 C332,454 330,410 362,410"/>
       <path d="M302,510 C332,510 330,420 362,420"/>
-      <path data-g="5" d="M842,400 C872,400 872,224 902,224"/>
-      <path data-g="5" d="M842,410 C872,410 872,414 902,414"/>
+      <path data-g="4" d="M842,400 C872,400 872,224 902,224"/>
+      <path data-g="4" d="M842,410 C872,410 872,414 902,414"/>
     </g>
     <text data-g="2" x="304" y="276" font-size="10.5" fill="#5F6B70" font-weight="600">model calls</text>
   </svg>
 
   <!-- Omnigent band -->
-  <div data-g="7" class="box" style="left:40px;top:118px;width:262px;height:134px;background:#fff;border:1.5px dashed var(--navy);padding:8px 12px">
-    <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:14px">Omnigent</b><span class="small" style="font-weight:600">Beta · open source</span></div>
+  <div data-g="6" class="box" style="left:40px;top:118px;width:262px;height:134px;background:#fff;border:1.5px dashed var(--navy);padding:8px 12px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:14px">Omnigent</b><span class="small" style="font-weight:600">open source</span></div>
     <div style="font-size:11.5px;line-height:1.35;margin:3px 0 5px">One layer over Claude Code, Codex, Cursor and Pi. Swap harness or model in one YAML line; share live sessions; enforce policies and a sandbox.</div>
     <div class="links"><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/omnigent/">docs ↗</a><a target="_blank" rel="noopener" class="dl" href="https://omnigent.ai/">omnigent.ai ↗</a><a target="_blank" rel="noopener" class="dl" href="https://www.databricks.com/blog/introducing-omnigent-meta-harness-combine-control-and-share-your-agents">blog ↗</a></div>
   </div>
@@ -345,7 +345,6 @@ claude mcp add playwright -- \
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--blue-t);border-color:#BBD3EC"><span><b>Gemini CLI</b><a target="_blank" rel="noopener" class="dl ml" href="https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-gemini">docs ↗</a></span><code>ug gemini</code></div>
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--lava-t);border-color:#FFC2B6"><span><b>Genie Code CLI</b><a target="_blank" rel="noopener" class="dl ml" href="https://learn.microsoft.com/en-us/azure/databricks/genie-code/genie-code-cli">docs ↗</a></span><code>genie</code></div>
   </div>
-  <div data-g="1" class="abs small" style="left:40px;top:546px;width:262px;line-height:1.4">Cursor connects with its own gateway endpoint and a personal access token. No Smart Router; <code>ug cursor</code> adds MCP tools only. <a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-cursor">docs ↗</a></div>
 
   <!-- Unity Gateway -->
   <div data-g="2" class="box" style="left:364px;top:118px;width:478px;height:544px;background:var(--navy);color:#fff;padding:14px 18px">
@@ -374,19 +373,18 @@ claude mcp add playwright -- \
         </g>
         <text x="60" y="113" text-anchor="middle" font-size="10" fill="#5F6B70">example sub-tasks →</text>
         <rect x="178" y="2" width="236" height="34" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
-        <text x="190" y="23" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Search the repo</tspan> → small, cheap model</text>
+        <text x="186" y="23" font-size="10" fill="#1B3139"><tspan font-weight="700">"Search the repo"</tspan> → small, cheap model</text>
         <rect x="178" y="50" width="236" height="34" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
-        <text x="190" y="71" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Write unit tests</tspan> → mid-size model</text>
+        <text x="186" y="71" font-size="10" fill="#1B3139"><tspan font-weight="700">"Write unit tests"</tspan> → mid-size model</text>
         <rect x="178" y="98" width="236" height="34" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
-        <text x="190" y="119" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Hard refactor</tspan> → stays on lead model</text>
+        <text x="186" y="119" font-size="10" fill="#1B3139"><tspan font-weight="700">"Hard refactor"</tspan> → stays on frontier model</text>
       </svg>
       <div style="font-size:11px;color:var(--mute);margin-top:6px;line-height:1.35">Admin picks the candidate models and turns it on by default. Developers can opt out per session. Savings show in the Smart Routing tab of the usage dashboard.</div>
     </div>
-    <div data-g="4" style="margin-top:8px;font-size:11px;line-height:1.38;opacity:.85">⚠︎ Bypass the gateway: CLI/API calls, MCP for Genie agents, UC functions and AI Search, agents started without <code style="color:#fff">ug</code>. Unity Catalog still checks their data access.</div>
   </div>
 
   <!-- Models -->
-  <div data-g="5" class="box" style="left:904px;top:118px;width:336px;height:212px;background:#fff;border:2px solid var(--lava);padding:10px 14px">
+  <div data-g="4" class="box" style="left:904px;top:118px;width:336px;height:212px;background:#fff;border:2px solid var(--lava);padding:10px 14px">
     <div class="lbl" style="color:var(--lava)">Databricks-hosted models</div>
     <div class="small" style="margin-bottom:9px">Foundation Model APIs · pay per token · no extra subscription</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
@@ -396,7 +394,7 @@ claude mcp add playwright -- \
     <div style="margin:9px 0 7px;font-size:11.5px;line-height:1.35">Called by Unity Catalog name, e.g. <code>system.ai.glm-5-3</code>. Switch in the agent with <code>/model</code>.</div>
     <div class="links"><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/">Foundation Model APIs ↗</a><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/supported-models">model list ↗</a><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-open-source-models">open source ↗</a></div>
   </div>
-  <div data-g="5" class="box" style="left:904px;top:338px;width:336px;height:152px;background:#fff;border:2px solid var(--blue);padding:10px 14px">
+  <div data-g="4" class="box" style="left:904px;top:338px;width:336px;height:152px;background:#fff;border:2px solid var(--blue);padding:10px 14px">
     <div style="display:flex;justify-content:space-between;align-items:center"><span class="lbl" style="color:var(--blue)">Your own provider accounts</span><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-bring-your-own-providers">docs ↗</a></div>
     <div class="small" style="margin-bottom:9px">register once; developers use their Databricks login, no API keys</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
@@ -404,10 +402,9 @@ claude mcp add playwright -- \
       <span class="chip">Anthropic</span><span class="chip">Amazon Bedrock</span>
     </div>
   </div>
-  <div data-g="6" class="box" style="left:904px;top:498px;width:336px;height:164px;background:var(--lava-t);border:1.5px solid #FFC2B6;padding:8px 14px">
+  <div data-g="5" class="box" style="left:904px;top:498px;width:336px;height:164px;background:var(--lava-t);border:1.5px solid #FFC2B6;padding:8px 14px">
     <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:13px">Genie Code’s own brain</b><span class="links"><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/databricks-ai/partner-powered">partner AI ↗</a><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/databricks-ai/databricks-ai-trust">models ↗</a></span></div>
     <div style="font-size:11.2px;line-height:1.36;margin-top:3px">Databricks picks the models: Azure OpenAI or Databricks-hosted models. No separate model subscription, for the CLI too.</div>
-    <div style="font-size:11.2px;line-height:1.36;margin-top:3px">⚠︎ If an admin turns partner-powered AI off, Genie Code loses agent mode and Genie Code CLI stops working.</div>
     <div style="font-size:11.2px;line-height:1.36;margin-top:3px"><b>Cost:</b> Genie Code and its CLI are pay-as-you-go, with a free monthly allowance per user. <a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/genie/budgets">pricing ↗</a></div>
   </div>
 
@@ -428,7 +425,7 @@ claude mcp add playwright -- \
     .tile b{font-size:11px}
   </style>
   <div class="abs title">Set it up once, then every task runs the same way</div>
-  <div class="abs sub">Five setup steps give an agent access, know-how, tools and a repo. Genie Code skips steps 2–3; it still needs step 4 for external tools such as Jira.</div>
+  <div class="abs sub">Five setup steps give an external agent access, know-how, tools and a repo. Genie Code requires less as it is native to the platform.</div>
 
   <svg class="ov" viewBox="0 0 1280 720">
     <defs>
@@ -512,7 +509,7 @@ pip install databricks-sdk</div>
     <div class="hd" style="color:var(--teal)">Unity Ontology</div>
     <div><span class="who none">NO SETUP</span></div>
     <div>Builds itself from your tables, dashboards and queries. Genie Code uses it automatically; other agents read it through the Genie One MCP tool (step 4).</div>
-    <div style="color:var(--mute)">Optional: sharpen it with metric views, domains and pages.</div>
+    <div style="color:var(--mute)">Sharpen it with metric views, domains and pages.</div>
     <div class="links"><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/unity-ontology/">docs ↗</a><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/unity-ontology">MCP ↗</a></div>
   </div>
 
@@ -531,12 +528,12 @@ pip install databricks-sdk</div>
 
   <div data-g="8" class="wf" style="left:262px;top:388px;width:340px;height:52px;background:var(--teal-t);border-color:var(--teal)"><b style="color:var(--teal)">Get context first</b> <a target="_blank" rel="noopener" class="dl ml" href="https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/unity-ontology">docs ↗</a><br>What does “uplift” mean? Which sales table is certified?</div>
 
-  <div data-g="9" class="abs" style="left:262px;top:446px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--lava)">PATH A · THROUGH CODE <span style="letter-spacing:0;font-weight:500;color:var(--mute)">— the only way changes reach prod</span></div>
+  <div data-g="9" class="abs" style="left:262px;top:446px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--lava)">PATH A · THROUGH CODE <span style="letter-spacing:0;font-weight:500;color:var(--mute)"></span></div>
   <div data-g="9" class="wf" style="left:262px;top:464px;width:178px;height:72px"><b>Edit code in Git</b><br>pipeline code, <code style="font-size:9.6px">databricks.yml</code>, Terraform</div>
   <div data-g="9" class="wf" style="left:462px;top:464px;width:256px;height:72px"><b>Pull request</b> <a target="_blank" rel="noopener" class="dl ml" href="https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/">CI/CD ↗</a> <a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/github">GitHub ↗</a><br>CI runs <code style="font-size:9.6px">bundle validate</code> + tests and deploys to dev. A person reviews the diff.</div>
   <div data-g="9" class="wf" style="left:740px;top:464px;width:190px;height:72px"><b>Merge → prod</b> <a target="_blank" rel="noopener" class="dl ml" href="https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/deployment-modes">modes ↗</a><br>CI/CD deploys to prod as the service principal</div>
 
-  <div data-g="10" class="abs" style="left:262px;top:548px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--lava)">PATH B · DIRECTLY IN THE WORKSPACE <span style="letter-spacing:0;font-weight:500;color:var(--mute)">— in dev; prod stays read-only</span></div>
+  <div data-g="10" class="abs" style="left:262px;top:548px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--lava)">PATH B · DIRECTLY IN THE WORKSPACE <span style="letter-spacing:0;font-weight:500;color:var(--mute)"></span></div>
   <div data-g="10" class="wf" style="left:262px;top:566px;width:668px;height:96px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:7px">
     <div class="tile"><b>MCP tools</b><br>run test SQL on the sales table<br><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/databricks-sql">DBSQL MCP ↗</a></div>
     <div class="tile"><b>Connectors</b><br>read the Jira ticket for the task<br><a target="_blank" rel="noopener" class="dl" href="https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/built-in-mcp-services">docs ↗</a></div>
@@ -560,7 +557,7 @@ pip install databricks-sdk</div>
   <div class="capbar"><div class="txt" id="cap"></div><div class="nav"><button id="bk" aria-label="Back">←</button><span class="ct" id="ct"></span><button id="fw" aria-label="Next">→</button><span>click or arrow keys</span></div></div>
 </div></div>
 <script>
-const CAPS = [['How data flows on Databricks, and where coding agents plug in','Data starts in your own systems: SAP, point of sale, commerce, Zendesk, ads','It lands in the <b>lakehouse</b>. Unity Catalog governs every table, model and agent','Pipelines turn it into <b>assets</b>: tables, dashboards, models, Genie agents, apps','People use the insights, and <b>write corrections and plans back</b> down','<b>Unity Ontology</b> records what every asset means. It is context only','Databricks and external coding agents <b>read that context</b> through MCP','And they <b>act on the platform directly</b>: API, CLI, MCP or browser'],['Four ways in, and they work the same for Genie Code and external agents','Every agent can use all four ways in','<b>REST API and SDKs</b>: an endpoint for almost every resource','<b>CLI and bundles</b>: the natural tool for a terminal agent; deploy code to dev','<b>MCP servers</b>: managed by Databricks, built from your assets, or your own','<b>Browser</b>: an agent clicks through the UI for anything not yet scripted','Unity Catalog checks every data call. Local file edits are not governed','Databricks ships the <b>tooling</b>: skills, plugins, skill registry, Unity Gateway CLI'],["The agent's brain: any model, governed in one gateway",'Start the agent with <b>ug</b>: Claude Code, Codex, Copilot, Gemini CLI, Genie Code CLI','Model calls go through <b>Unity Gateway</b>: permissions, budgets, usage, one central config','<b>Smart Router</b> keeps the lead model for planning and sends routine work to cheaper models','Some calls <b>bypass the gateway</b>; Unity Catalog still checks their data access','Models come from <b>Databricks</b> or from <b>your own provider accounts</b>',"Genie Code's models are picked by Databricks; it is pay-as-you-go",'<b>Omnigent</b> (Beta) puts several agents under one set of policies'],['Set it up once, then every task runs the same way','<b>1 · Coding agent</b>: external agents come from the vendor; Genie Code is built in','<b>2 · Connect and govern</b>: admin turns on previews and publishes the config; developers run ug configure','<b>3 · Databricks plugin</b>: skills, commands and hooks that teach the agent Databricks','<b>4 · Tools</b>: MCP tools and connectors, CLI and API. The plugin does not add these','<b>5 · Git repo and environments</b>: bundle and Terraform; only CI/CD writes to prod','<b>Unity Ontology</b> needs no setup: it builds itself from your assets','Then work. Example task: add a promotion-uplift column to the retail sales pipeline','First the agent <b>gets context</b>: what does uplift mean, which table is certified?','<b>Path A, through code</b>: edit in Git, pull request with tests, merge deploys to prod','<b>Path B, directly in dev</b>: test SQL, read the ticket, run the job, check the dashboard']];
+const CAPS = [['How data flows on Databricks, and where coding agents plug in','Data starts in your own systems: SAP, point of sale, commerce, Zendesk, ads','It lands in the <b>lakehouse</b>. Unity Catalog governs every table, model and agent','Pipelines turn it into <b>assets</b>: tables, dashboards, models, Genie agents, apps','People use the insights, and <b>write corrections and plans back</b> down','<b>Unity Ontology</b> records what every asset means. It is context only','Databricks and external coding agents <b>read that context</b> through MCP','And they <b>act on the platform directly</b>: API, CLI, MCP or browser'],['Four ways in, and they work the same for Genie Code and external agents','Every agent can use all four ways in','<b>REST API and SDKs</b>: an endpoint for almost every resource','<b>CLI and bundles</b>: the natural tool for a terminal agent; deploy code to dev','<b>MCP servers</b>: managed by Databricks, built from your assets, or your own','<b>Browser</b>: an agent clicks through the UI for anything not yet scripted','Unity Catalog checks every data call. Local file edits are not governed','Databricks ships the <b>tooling</b>: skills, plugins, skill registry, Unity Gateway CLI'],["The agent's brain: any model, governed in one gateway",'Start the agent with <b>ug</b>: Claude Code, Codex, Copilot, Gemini CLI, Genie Code CLI','Model calls go through <b>Unity Gateway</b>: permissions, budgets, usage, one central config','<b>Smart Router</b> keeps the lead model for planning and sends routine work to cheaper models','Models come from <b>Databricks</b> or from <b>your own provider accounts</b>',"Genie Code's models are picked by Databricks; it is pay-as-you-go",'<b>Omnigent</b> (Beta) puts several agents under one set of policies'],['Set it up once, then every task runs the same way','<b>1 · Coding agent</b>: external agents come from the vendor; Genie Code is built in','<b>2 · Connect and govern</b>: admin turns on previews and publishes the config; developers run ug configure','<b>3 · Databricks plugin</b>: skills, commands and hooks that teach the agent Databricks','<b>4 · Tools</b>: MCP tools and connectors, CLI and API. The plugin does not add these','<b>5 · Git repo and environments</b>: bundle and Terraform; only CI/CD writes to prod','<b>Unity Ontology</b> needs no setup: it builds itself from your assets','Then work. Example task: add a promotion-uplift column to the retail sales pipeline','First the agent <b>gets context</b>: what does uplift mean, which table is certified?','<b>Path A, through code</b>: edit in Git, pull request with tests, merge deploys to prod','<b>Path B, directly in dev</b>: test SQL, read the ticket, run the job, check the dashboard']];
 const scenes = [...document.querySelectorAll('.scene')];
 const cap = document.getElementById('cap');
 let cur = 0, step = 0;
