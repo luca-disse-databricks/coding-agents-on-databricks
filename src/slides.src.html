@@ -75,7 +75,7 @@
     <!-- user write-back loop -->
     <path d="M188,154 H122 V597 H186" fill="none" stroke="#1B3139" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
     <path d="M122,440 H186" fill="none" stroke="#1B3139" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
-    <text transform="translate(110,385) rotate(-90)" text-anchor="middle" font-size="11" fill="#1B3139" font-weight="700">users write back ▼  e.g. app on Lakebase → tables; a job → source apps</text>
+    <g class="wb"><text transform="translate(110,385) rotate(-90)" text-anchor="middle" font-size="11" fill="#1B3139" font-weight="700">users write back ▼  e.g. app on Lakebase → tables; a job → source apps</text></g>
     <!-- ontology describes assets + lakehouse -->
     <g stroke="#0B7F7A" stroke-width="2" fill="#0B7F7A">
       <line x1="760" y1="274" x2="785" y2="274"/><circle cx="760" cy="274" r="3.5"/>
@@ -156,7 +156,7 @@
   </div>
 
   <!-- Agents -->
-  <div class="box" style="left:1058px;top:125px;width:182px;height:200px;background:#fff;border:2px solid var(--lava);padding:11px 12px">
+  <div class="box" style="left:1058px;top:125px;width:182px;height:214px;background:#fff;border:2px solid var(--lava);padding:11px 12px">
     <div class="lbl" style="color:var(--lava)">Databricks agents</div>
     <div class="small" style="margin-bottom:7px">built in · Databricks models</div>
     <div style="display:flex;flex-direction:column;gap:6px">
@@ -221,7 +221,7 @@
       <li>Official SDKs for Python, Java and Go</li>
       <li>Agents use it for anything they script themselves</li>
     </ul>
-    <div class="code" style="font-size:10.5px"><span class="c"># Python SDK: databricks-sdk</span>
+    <div class="code abs" style="left:14px;right:14px;top:174px;font-size:10.5px"><span class="c"># Python SDK: databricks-sdk</span>
 w = WorkspaceClient()
 w.clusters.list()
 w.jobs.run_now(job_id=123)</div>
@@ -235,7 +235,7 @@ w.jobs.run_now(job_id=123)</div>
       <li>Declarative Automation Bundles put jobs, pipelines, dashboards and apps in git as code</li>
       <li><code>databricks genie ask</code> answers data questions</li>
     </ul>
-    <div class="code">databricks auth login
+    <div class="code abs" style="left:14px;right:14px;top:174px">databricks auth login
 databricks bundle validate
 databricks bundle deploy -t dev</div>
     <div class="links abs" style="left:14px;bottom:12px"><a class="dl" href="@@/dev-tools/cli/">CLI ↗</a><a class="dl" href="@@/dev-tools/bundles/">Bundles ↗</a><a class="dl" href="@@/dev-tools/cli/reference/genie-commands">genie commands ↗</a></div>
@@ -248,7 +248,7 @@ databricks bundle deploy -t dev</div>
       <li><b>From your assets:</b> Genie agents, UC functions, AI Search (Preview, not via Unity Gateway)</li>
       <li><b>Your own:</b> custom MCP servers hosted on Databricks Apps</li>
     </ul>
-    <div class="code"><span class="c"># add servers you have access to</span>
+    <div class="code abs" style="left:14px;right:14px;top:174px"><span class="c"># add servers you have access to</span>
 ug mcp add
 genie mcp add genie_one --url …</div>
     <div class="links abs" style="left:14px;bottom:12px"><a class="dl" href="@@/agents/mcp-tools/built-in-mcp-services">managed ↗</a><a class="dl" href="@@/agents/mcp-tools/genie-mcp">Genie One ↗</a><a class="dl" href="@@/agents/mcp-tools/databricks-sql">DBSQL ↗</a><a class="dl" href="@@/agents/mcp-tools/custom-mcp">custom ↗</a></div>
@@ -261,7 +261,7 @@ genie mcp add genie_one --url …</div>
       <li>Use it to check a dashboard, a Databricks App or anything not yet scripted</li>
       <li>⚠︎ General agent tooling (e.g. Playwright MCP), not a Databricks feature</li>
     </ul>
-    <div class="code"><span class="c"># give Claude Code a browser</span>
+    <div class="code abs" style="left:14px;right:14px;top:174px"><span class="c"># give Claude Code a browser</span>
 claude mcp add playwright -- \
   npx @playwright/mcp@latest</div>
     <div class="links abs" style="left:14px;bottom:12px"><a class="dl" href="https://github.com/microsoft/playwright-mcp">Playwright MCP (GitHub) ↗</a></div>
@@ -296,15 +296,15 @@ claude mcp add playwright -- \
   <svg class="ov" viewBox="0 0 1280 720">
     <defs><marker id="ah3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1B3139"/></marker></defs>
     <g stroke="#1B3139" stroke-width="2" fill="none" marker-end="url(#ah3)">
-      <path d="M302,274 C332,274 330,380 362,380"/>
-      <path d="M302,330 C332,330 330,390 362,390"/>
-      <path d="M302,386 C332,386 330,400 362,400"/>
-      <path d="M302,442 C332,442 330,410 362,410"/>
-      <path d="M302,498 C332,498 330,420 362,420"/>
-      <path d="M842,400 C872,400 872,229 902,229"/>
-      <path d="M842,410 C872,410 872,418 902,418"/>
+      <path d="M302,272 C332,272 330,380 362,380"/>
+      <path d="M302,328 C332,328 330,390 362,390"/>
+      <path d="M302,384 C332,384 330,400 362,400"/>
+      <path d="M302,440 C332,440 330,410 362,410"/>
+      <path d="M302,496 C332,496 330,420 362,420"/>
+      <path d="M842,400 C872,400 872,224 902,224"/>
+      <path d="M842,410 C872,410 872,413 902,413"/>
     </g>
-    <text x="304" y="264" font-size="10.5" fill="#5F6B70" font-weight="600">model calls</text>
+    <text x="304" y="262" font-size="10.5" fill="#5F6B70" font-weight="600">model calls</text>
   </svg>
 
   <!-- Omnigent band -->
@@ -315,14 +315,14 @@ claude mcp add playwright -- \
   </div>
 
   <!-- Agents column -->
-  <div class="box" style="left:40px;top:244px;width:262px;height:282px;display:flex;flex-direction:column;gap:12px">
+  <div class="box" style="left:40px;top:250px;width:262px;height:268px;display:flex;flex-direction:column;gap:12px">
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--blue-t);border-color:#BBD3EC"><span><b>Claude Code</b><a class="dl ml" href="@@/ai-gateway/coding-agent-claude">docs ↗</a></span><code>ug claude</code></div>
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--blue-t);border-color:#BBD3EC"><span><b>Codex</b><a class="dl ml" href="@@/ai-gateway/coding-agent-codex">docs ↗</a></span><code>ug codex</code></div>
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--blue-t);border-color:#BBD3EC"><span><b>GitHub Copilot</b><a class="dl ml" href="@@/ai-gateway/coding-agent-copilot">docs ↗</a></span><code>ug copilot</code></div>
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--blue-t);border-color:#BBD3EC"><span><b>Gemini CLI</b><a class="dl ml" href="@@/ai-gateway/coding-agent-gemini">docs ↗</a></span><code>ug gemini</code></div>
     <div class="chip" style="height:44px;justify-content:space-between;background:var(--lava-t);border-color:#FFC2B6"><span><b>Genie Code CLI</b><a class="dl ml" href="@@/genie-code/genie-code-cli">docs ↗</a></span><code>genie</code></div>
   </div>
-  <div class="abs small" style="left:40px;top:536px;width:262px;line-height:1.4">Cursor connects with its own gateway endpoint and a personal access token. No Smart Router; <code>ug cursor</code> adds MCP tools only. <a class="dl" href="@@/ai-gateway/coding-agent-cursor">docs ↗</a></div>
+  <div class="abs small" style="left:40px;top:532px;width:262px;line-height:1.4">Cursor connects with its own gateway endpoint and a personal access token. No Smart Router; <code>ug cursor</code> adds MCP tools only. <a class="dl" href="@@/ai-gateway/coding-agent-cursor">docs ↗</a></div>
 
   <!-- Unity Gateway -->
   <div class="box" style="left:364px;top:118px;width:478px;height:544px;background:var(--navy);color:#fff;padding:16px 18px">
@@ -339,23 +339,23 @@ claude mcp add playwright -- \
     <div style="margin-top:14px;background:#fff;color:var(--ink);border-radius:10px;padding:12px 14px">
       <div style="display:flex;justify-content:space-between;align-items:center"><span><b style="font-size:15px">Smart Router</b><a class="dl ml" href="@@/ai-gateway/smart-router">how it works ↗</a> <a class="dl" href="@@/ai-gateway/coding-agent-configure-smart-routing">admin setup ↗</a></span><span class="small">Claude Code &amp; Codex via <code>ug</code></span></div>
       <div style="font-size:11.5px;color:var(--mute);margin:2px 0 10px">Keeps the expensive model for thinking, sends routine work to cheaper ones</div>
-      <svg width="442" height="150" viewBox="0 0 442 150">
+      <svg width="414" height="150" viewBox="0 0 414 150">
         <defs><marker id="ah4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1B3139"/></marker></defs>
-        <rect x="0" y="45" width="130" height="58" rx="8" fill="#FFE9E4" stroke="#FF3621"/>
-        <text x="65" y="69" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1B3139">Lead model</text>
-        <text x="65" y="86" text-anchor="middle" font-size="10.5" fill="#5F6B70">plans the task</text>
+        <rect x="0" y="45" width="120" height="58" rx="8" fill="#FFE9E4" stroke="#FF3621"/>
+        <text x="60" y="69" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1B3139">Lead model</text>
+        <text x="60" y="86" text-anchor="middle" font-size="10.5" fill="#5F6B70">plans the task</text>
         <g stroke="#1B3139" stroke-width="1.6" fill="none" marker-end="url(#ah4)">
-          <path d="M130,64 C170,64 165,22 208,22"/>
-          <path d="M130,74 L208,74"/>
-          <path d="M130,84 C170,84 165,126 208,126"/>
+          <path d="M120,64 C150,64 148,22 176,22"/>
+          <path d="M120,74 L176,74"/>
+          <path d="M120,84 C150,84 148,126 176,126"/>
         </g>
-        <text x="65" y="122" text-anchor="middle" font-size="10" fill="#5F6B70">example sub-tasks →</text>
-        <rect x="210" y="4" width="232" height="36" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
-        <text x="222" y="26" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Search the repo</tspan> → small, cheap model</text>
-        <rect x="210" y="56" width="232" height="36" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
-        <text x="222" y="78" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Write unit tests</tspan> → mid-size model</text>
-        <rect x="210" y="108" width="232" height="36" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
-        <text x="222" y="130" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Hard refactor</tspan> → stays on lead model</text>
+        <text x="60" y="122" text-anchor="middle" font-size="10" fill="#5F6B70">example sub-tasks →</text>
+        <rect x="178" y="4" width="236" height="36" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
+        <text x="190" y="26" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Search the repo</tspan> → small, cheap model</text>
+        <rect x="178" y="56" width="236" height="36" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
+        <text x="190" y="78" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Write unit tests</tspan> → mid-size model</text>
+        <rect x="178" y="108" width="236" height="36" rx="7" fill="#F9F7F4" stroke="#D8D5CE"/>
+        <text x="190" y="130" font-size="11.5" fill="#1B3139"><tspan font-weight="700">Hard refactor</tspan> → stays on lead model</text>
       </svg>
       <div style="font-size:11px;color:var(--mute);margin-top:6px;line-height:1.35">Admin picks the candidate models and turns it on by default. Developers can opt out per session. Savings show in the Smart Routing tab of the usage dashboard.</div>
     </div>
@@ -363,17 +363,17 @@ claude mcp add playwright -- \
   </div>
 
   <!-- Models -->
-  <div class="box" style="left:904px;top:118px;width:336px;height:222px;background:#fff;border:2px solid var(--lava);padding:12px 14px">
+  <div class="box" style="left:904px;top:118px;width:336px;height:212px;background:#fff;border:2px solid var(--lava);padding:12px 14px">
     <div class="lbl" style="color:var(--lava)">Databricks-hosted models</div>
     <div class="small" style="margin-bottom:9px">Foundation Model APIs · pay per token · no extra subscription</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
       <span class="chip"><b>Claude</b></span><span class="chip"><b>GPT</b></span>
-      <span class="chip"><b>Gemini</b></span><span class="chip" style="flex-direction:column">Open source<b>GLM · Kimi · DeepSeek</b></span>
+      <span class="chip"><b>Gemini</b></span><span class="chip" style="flex-direction:column;font-size:11.5px">Open source<b style="white-space:nowrap">GLM · Kimi · DeepSeek</b></span>
     </div>
     <div style="margin:9px 0 7px;font-size:11.5px;line-height:1.35">Called by Unity Catalog name, e.g. <code>system.ai.glm-5-3</code>. Switch in the agent with <code>/model</code>.</div>
     <div class="links"><a class="dl" href="@@/machine-learning/foundation-model-apis/">Foundation Model APIs ↗</a><a class="dl" href="@@/machine-learning/foundation-model-apis/supported-models">model list ↗</a><a class="dl" href="@@/ai-gateway/coding-agent-open-source-models">open source ↗</a></div>
   </div>
-  <div class="box" style="left:904px;top:352px;width:336px;height:132px;background:#fff;border:2px solid var(--blue);padding:12px 14px">
+  <div class="box" style="left:904px;top:342px;width:336px;height:142px;background:#fff;border:2px solid var(--blue);padding:12px 14px">
     <div style="display:flex;justify-content:space-between;align-items:center"><span class="lbl" style="color:var(--blue)">Your own provider accounts</span><a class="dl" href="@@/ai-gateway/coding-agent-bring-your-own-providers">docs ↗</a></div>
     <div class="small" style="margin-bottom:9px">register once; developers use their Databricks login, no API keys</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
@@ -395,7 +395,7 @@ claude mcp add playwright -- \
 <section class="slide">
   <!-- Slide 4: setup and workflow. Edit the words between tags; captions are in src/build_site.py (CAPS). -->
   <style>
-    .card{position:absolute;top:132px;width:185px;height:228px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font-size:10.5px;line-height:1.33;z-index:1;display:flex;flex-direction:column;gap:3px}
+    .card{position:absolute;top:132px;width:185px;height:232px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:7px 10px;font-size:10.5px;line-height:1.33;z-index:1;display:flex;flex-direction:column;gap:2px}
     .card .hd{display:flex;align-items:center;font-size:13px;font-weight:700;line-height:1.15}
     .who{display:inline-block;align-self:flex-start;border-radius:5px;padding:1px 6px;font-size:9.3px;font-weight:700;letter-spacing:.03em}
     .who.out{background:var(--blue-t);color:var(--blue)} .who.adm{background:var(--oat2);color:var(--navy)} .who.dev{background:var(--lava-t);color:var(--lava)} .who.none{background:#fff;color:var(--teal);border:1px solid var(--teal)}
@@ -430,8 +430,8 @@ claude mcp add playwright -- \
       <line x1="440" y1="500" x2="460" y2="500"/><line x1="718" y1="500" x2="738" y2="500"/>
       <line x1="930" y1="500" x2="966" y2="500"/><line x1="930" y1="612" x2="966" y2="612"/>
     </g>
-    <path d="M968,410 H524" stroke="#0B7F7A" stroke-width="1.8" stroke-dasharray="5 4" fill="none" marker-end="url(#a8t)"/>
-    <text x="745" y="403" text-anchor="middle" font-size="10.5" fill="#0B7F7A" font-weight="600">learns automatically from your tables, dashboards and queries</text>
+    <path d="M968,410 H606" stroke="#0B7F7A" stroke-width="1.8" stroke-dasharray="5 4" fill="none" marker-end="url(#a8t)"/>
+    <text x="785" y="403" text-anchor="middle" font-size="10.5" fill="#0B7F7A" font-weight="600">learns automatically from your tables, dashboards and queries</text>
   </svg>
 
   <!-- SETUP ROW -->
@@ -511,7 +511,7 @@ pip install databricks-sdk</div>
     </div>
   </div>
 
-  <div class="wf" style="left:262px;top:388px;width:258px;height:52px;background:var(--teal-t);border-color:var(--teal)"><b style="color:var(--teal)">Get context first</b> <a class="dl ml" href="@@/agents/mcp-tools/unity-ontology">docs ↗</a><br>What does “uplift” mean? Which sales table is certified?</div>
+  <div class="wf" style="left:262px;top:388px;width:340px;height:52px;background:var(--teal-t);border-color:var(--teal)"><b style="color:var(--teal)">Get context first</b> <a class="dl ml" href="@@/agents/mcp-tools/unity-ontology">docs ↗</a><br>What does “uplift” mean? Which sales table is certified?</div>
 
   <div class="abs" style="left:262px;top:446px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--lava)">PATH A · THROUGH CODE <span style="letter-spacing:0;font-weight:500;color:var(--mute)">— the only way changes reach prod</span></div>
   <div class="wf" style="left:262px;top:464px;width:178px;height:72px"><b>Edit code in Git</b><br>pipeline code, <code style="font-size:9.6px">databricks.yml</code>, Terraform</div>
