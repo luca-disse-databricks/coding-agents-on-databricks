@@ -86,7 +86,7 @@ CAPS = {
         "<b>Smart Router</b> keeps the lead model for planning and sends routine work to cheaper models",
         "Models come from <b>Databricks</b> or from <b>your own provider accounts</b>",
         "Genie Code's models are picked by Databricks; it is pay-as-you-go",
-        "<b>Omnigent</b> (Beta) puts several agents under one set of policies"],
+        "<b>Omnigent</b> puts several agents under one set of policies"],
     3: ["Set it up once, then every task runs the same way",
         "<b>1 · Coding agent</b>: external agents come from the vendor; Genie Code is built in",
         "<b>2 · Connect and govern</b>: admin turns on previews and publishes the config; developers run ug configure",
